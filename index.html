@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>逢甲大學全球行銷碩士班 — Google Ads 投放結案報告（M1530022 張晏甄）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans TC"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            babypink: {
+              50: '#FFF8FB',
+              100: '#FFEBF3',
+              200: '#FFC2D4',
+              300: '#FF9EBB',
+              400: '#FF8FA3',
+              500: '#F472B6',
+            },
+            lavender: {
+              50: '#FBF6FF',
+              100: '#F6EEFF',
+              200: '#E5D4FF',
+              300: '#D4BBFF',
+              400: '#B892FF',
+              500: '#9D7BFF',
+              600: '#A855F7',
+            },
+            plum: {
+              900: '#3D2C4D',
+              700: '#5A456E',
+              500: '#7B688C',
+              300: '#B8A8C8',
+            }
+          },
+          boxShadow: {
+            'pastel': '0 10px 30px -10px rgba(157, 123, 255, 0.16), 0 4px 16px -6px rgba(244, 114, 182, 0.12)',
+            'pastel-lg': '0 20px 45px -15px rgba(157, 123, 255, 0.25), 0 10px 25px -10px rgba(244, 114, 182, 0.18)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background: linear-gradient(145deg, #FFF8FB 0%, #FBF6FF 50%, #F6EEFF 100%);
+      background-attachment: fixed;
+      color: #3D2C4D;
+      font-family: "Noto Sans TC", system-ui, -apple-system, sans-serif;
+    }
+    .pastel-card {
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid #F3E1F5;
+      border-radius: 24px;
+    }
+    .nav-pill-active {
+      background: linear-gradient(135deg, #FF8FA3 0%, #9D7BFF 100%) !important;
+      color: #FFFFFF !important;
+      border-color: transparent !important;
+      box-shadow: 0 8px 20px -6px rgba(157, 123, 255, 0.45);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes barRise {
+      from { transform: scaleY(0); }
+      to { transform: scaleY(1); }
+    }
+    .svg-bar-anim {
+      transform-box: fill-box;
+      transform-origin: bottom;
+      animation: barRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-babypink-200 selection:text-plum-900 relative overflow-x-hidden">
+
+  <!-- Decorative Ambient Pastel Orbs -->
+  <div class="fixed -top-24 -left-24 w-96 h-96 rounded-full bg-babypink-200/35 blur-3xl pointer-events-none z-0"></div>
+  <div class="fixed top-1/3 -right-28 w-[28rem] h-[28rem] rounded-full bg-lavender-300/30 blur-3xl pointer-events-none z-0"></div>
+  <div class="fixed -bottom-24 left-1/4 w-96 h-96 rounded-full bg-babypink-300/25 blur-3xl pointer-events-none z-0"></div>
+
+  <!-- Mobile Top Sticky Header -->
+  <header class="lg:hidden sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-[#F3E1F5] px-4 py-3">
+    <div class="flex items-center justify-between mb-2.5">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#FF9EBB] to-[#B892FF] text-white font-black flex items-center justify-center shadow-pastel text-xs tracking-wider">
+          FCU
+        </div>
+        <div>
+          <h1 class="text-sm font-bold text-plum-900 leading-tight">逢甲大學全球行銷碩士班</h1>
+          <p class="text-[11px] font-extrabold text-lavender-500">M1530022 張晏甄 · 結案報告</p>
+        </div>
+      </div>
+      <span class="px-2.5 py-1 rounded-full bg-lavender-100 text-plum-700 text-[11px] font-bold border border-[#F3E1F5]">
+        2026/12/07 – 12/13
+      </span>
+    </div>
+    <nav class="flex gap-2 overflow-x-auto no-scrollbar pb-0.5" id="mobileNav">
+      <a href="#sec-overview" class="nav-link nav-pill-active shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold text-plum-700 bg-white border border-[#F3E1F5] transition">核心投放總覽</a>
+      <a href="#sec-schedule" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold text-plum-700 bg-white border border-[#F3E1F5] transition">時段與成長洞察</a>
+      <a href="#sec-demographics" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold text-plum-700 bg-white border border-[#F3E1F5] transition">目標客層年齡</a>
+      <a href="#sec-channels" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold text-plum-700 bg-white border border-[#F3E1F5] transition">頻道與跨裝置</a>
+      <a href="#sec-themes" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold text-plum-700 bg-white border border-[#F3E1F5] transition">17組搜尋主題</a>
+      <a href="#sec-assets" class="nav-link shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold text-plum-700 bg-white border border-[#F3E1F5] transition">素材與模擬預覽</a>
+    </nav>
+  </header>
+
+  <div class="relative z-10 max-w-7xl mx-auto flex flex-col lg:flex-row min-h-screen px-4 sm:px-6 lg:px-8 py-6 lg:py-8 gap-7">
+
+    <!-- Desktop Fixed Left Sidebar -->
+    <aside class="hidden lg:flex lg:w-72 shrink-0 flex-col justify-between sticky top-8 h-[calc(100vh-4rem)] pastel-card p-6 shadow-pastel overflow-y-auto no-scrollbar">
+      <div>
+        <!-- Brand Badge -->
+        <div class="flex items-center gap-3.5 pb-5 border-b border-[#F3E1F5]">
+          <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#FF9EBB] to-[#B892FF] text-white font-black flex items-center justify-center shadow-pastel text-sm tracking-wider">
+            FCU
+          </div>
+          <div>
+            <span class="inline-block px-2 py-0.5 rounded-md bg-babypink-100 text-babypink-500 text-[10px] font-extrabold tracking-wider uppercase mb-1">Performance Max</span>
+            <h2 class="text-base font-black text-plum-900 leading-snug">逢甲大學<br>全球行銷碩士班</h2>
+          </div>
+        </div>
+
+        <!-- Student Identity Card -->
+        <div class="mt-4 p-4 rounded-2xl bg-gradient-to-br from-babypink-50 to-lavender-50 border border-[#F3E1F5] space-y-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="text-plum-500 font-medium">報告製作者</span>
+            <span class="font-black text-plum-900">M1530022 張晏甄</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-plum-500 font-medium">活動名稱</span>
+            <span class="font-bold text-plum-900">Campaign #1</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-plum-500 font-medium">統計區間</span>
+            <span class="font-bold text-lavender-500">12/07 – 12/13</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="text-plum-500 font-medium">總廣告花費</span>
+            <span class="font-extrabold text-babypink-500">NT$ 143.25</span>
+          </div>
+        </div>
+
+        <!-- 6 Section Anchor Navigation -->
+        <nav class="mt-5 space-y-1.5" id="desktopNav">
+          <a href="#sec-overview" class="nav-link nav-pill-active flex items-center gap-3 px-4 py-2.5 rounded-2xl text-xs font-bold text-plum-700 hover:bg-lavender-50 transition-all">
+            <span class="w-5 h-5 rounded-lg bg-white/25 flex items-center justify-center text-[11px]">01</span>
+            核心投放數據總覽
+          </a>
+          <a href="#sec-schedule" class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-2xl text-xs font-bold text-plum-700 hover:bg-lavender-50 transition-all">
+            <span class="w-5 h-5 rounded-lg bg-lavender-100 text-lavender-500 flex items-center justify-center text-[11px]">02</span>
+            廣告時段與成長洞察
+          </a>
+          <a href="#sec-demographics" class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-2xl text-xs font-bold text-plum-700 hover:bg-lavender-50 transition-all">
+            <span class="w-5 h-5 rounded-lg bg-babypink-100 text-babypink-500 flex items-center justify-center text-[11px]">03</span>
+            目標客層年齡分布
+          </a>
+          <a href="#sec-channels" class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-2xl text-xs font-bold text-plum-700 hover:bg-lavender-50 transition-all">
+            <span class="w-5 h-5 rounded-lg bg-lavender-100 text-lavender-500 flex items-center justify-center text-[11px]">04</span>
+            頻道分布與跨裝置表現
+          </a>
+          <a href="#sec-themes" class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-2xl text-xs font-bold text-plum-700 hover:bg-lavender-50 transition-all">
+            <span class="w-5 h-5 rounded-lg bg-babypink-100 text-babypink-500 flex items-center justify-center text-[11px]">05</span>
+            17 組搜尋主題策略矩陣
+          </a>
+          <a href="#sec-assets" class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-2xl text-xs font-bold text-plum-700 hover:bg-lavender-50 transition-all">
+            <span class="w-5 h-5 rounded-lg bg-lavender-100 text-lavender-500 flex items-center justify-center text-[11px]">06</span>
+            素材明細與全版位預覽
+          </a>
+        </nav>
+      </div>
+
+      <!-- Bottom Copy Button -->
+      <div class="pt-4 border-t border-[#F3E1F5]">
+        <button onclick="copyReportSummary()" class="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF] hover:opacity-95 text-white font-extrabold text-xs shadow-pastel transition-all flex items-center justify-center gap-2 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          一鍵複製完整結案摘要
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Content Column -->
+    <main class="flex-1 space-y-8 pb-12">
+
+      <!-- Hero Banner -->
+      <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#FF9EBB] via-[#E599F7] to-[#9D7BFF] p-7 sm:p-9 text-white shadow-pastel-lg">
+        <div class="relative z-10 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/25 backdrop-blur-md text-xs font-extrabold border border-white/40">
+              <span>M1530022 張晏甄</span>
+              <span>·</span>
+              <span>逢甲大學全球行銷碩士班（FCU Global Marketing）</span>
+            </div>
+            <a href="https://globalmarketing.fcu.edu.tw/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/20 hover:bg-white/30 text-xs font-bold border border-white/35 transition">
+              <span>https://globalmarketing.fcu.edu.tw/</span>
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="space-y-2 max-w-3xl">
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight leading-snug">
+              2026/12/07 – 12/13 最高成效廣告（Performance Max）投放結案報告
+            </h1>
+            <p class="text-xs sm:text-sm text-white/90 font-medium">
+              小預算精準導流實證｜涵蓋 YouTube 影音與 Google 探索雙引擎觸及、17 組搜尋主題訊號與多維度客層受眾剖析
+            </p>
+          </div>
+
+          <!-- 4 Core Hero Metric Cards -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-1">
+            <div class="rounded-2xl bg-white/20 backdrop-blur-md border border-white/35 p-4">
+              <div class="text-[11px] font-bold text-white/85">總曝光 (Impressions)</div>
+              <div class="text-2xl sm:text-3xl font-black mt-1">1,794</div>
+              <div class="text-[11px] text-white/85 mt-0.5">跨版位品牌觸及</div>
+            </div>
+            <div class="rounded-2xl bg-white/20 backdrop-blur-md border border-white/35 p-4">
+              <div class="text-[11px] font-bold text-white/85">總點擊 (Clicks)</div>
+              <div class="text-2xl sm:text-3xl font-black mt-1">83</div>
+              <div class="text-[11px] text-white/85 mt-0.5">100% 行動端精準進站</div>
+            </div>
+            <div class="rounded-2xl bg-white/20 backdrop-blur-md border border-white/35 p-4">
+              <div class="text-[11px] font-bold text-white/85">平均點閱率 (CTR)</div>
+              <div class="text-2xl sm:text-3xl font-black mt-1">4.63%</div>
+              <div class="text-[11px] text-white/85 mt-0.5">大幅優於教育產業均值</div>
+            </div>
+            <div class="rounded-2xl bg-white/20 backdrop-blur-md border border-white/35 p-4">
+              <div class="text-[11px] font-bold text-white/85">平均 CPC / 總花費</div>
+              <div class="text-2xl sm:text-3xl font-black mt-1">$1.73</div>
+              <div class="text-[11px] text-white/85 mt-0.5">總花費 NT$ 143.25</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="absolute -right-14 -top-14 w-60 h-60 rounded-full bg-white/15 blur-2xl pointer-events-none"></div>
+        <div class="absolute left-1/3 -bottom-20 w-72 h-72 rounded-full bg-babypink-200/25 blur-2xl pointer-events-none"></div>
+      </section>
+
+      <!-- Section 1: Core投放數據總覽 (2026/12/07 – 12/13) -->
+      <section id="sec-overview" class="scroll-mt-24 space-y-4">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-babypink-500">Section 01 · Campaign Overview</span>
+            <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-0.5">核心投放數據總覽（2026/12/07 – 12/13）</h2>
+          </div>
+          <span class="text-xs font-bold text-plum-500">數據來源：Google Ads 廣告活動總覽報表</span>
+        </div>
+
+        <!-- 6 Core KPI Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="pastel-card p-5 shadow-pastel">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-plum-500">總曝光次數</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-babypink-100 text-babypink-500 text-[11px] font-extrabold">Impressions</span>
+            </div>
+            <div class="text-3xl font-black text-plum-900 mt-2">1,794 <span class="text-sm font-bold text-plum-500">次</span></div>
+            <p class="text-xs text-plum-500 mt-1.5">YouTube 1,576 次 + 探索 218 次</p>
+          </div>
+
+          <div class="pastel-card p-5 shadow-pastel">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-plum-500">網站點擊次數</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-lavender-100 text-lavender-500 text-[11px] font-extrabold">Clicks</span>
+            </div>
+            <div class="text-3xl font-black text-plum-900 mt-2">83 <span class="text-sm font-bold text-plum-500">次</span></div>
+            <p class="text-xs text-plum-500 mt-1.5">導流至逢甲全球行銷碩士班官網</p>
+          </div>
+
+          <div class="pastel-card p-5 shadow-pastel">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-plum-500">平均點閱率</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-babypink-100 text-babypink-500 text-[11px] font-extrabold">CTR</span>
+            </div>
+            <div class="text-3xl font-black text-babypink-500 mt-2">4.63%</div>
+            <p class="text-xs text-plum-500 mt-1.5">高於高教推廣平均 1.5%~2.0%</p>
+          </div>
+
+          <div class="pastel-card p-5 shadow-pastel">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-plum-500">平均單次點擊出價</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-lavender-100 text-lavender-500 text-[11px] font-extrabold">Avg. CPC</span>
+            </div>
+            <div class="text-3xl font-black text-lavender-500 mt-2">NT$ 1.73</div>
+            <p class="text-xs text-plum-500 mt-1.5">週六單日最低下探至 NT$ 1.10</p>
+          </div>
+
+          <div class="pastel-card p-5 shadow-pastel">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-plum-500">總廣告花費</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-babypink-100 text-babypink-500 text-[11px] font-extrabold">Total Cost</span>
+            </div>
+            <div class="text-3xl font-black text-plum-900 mt-2">NT$ 143.25</div>
+            <p class="text-xs text-plum-500 mt-1.5">小額預算精準控管零浪費</p>
+          </div>
+
+          <div class="pastel-card p-5 shadow-pastel">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-plum-500">總互動次數</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-lavender-100 text-lavender-500 text-[11px] font-extrabold">Engagements</span>
+            </div>
+            <div class="text-3xl font-black text-lavender-600 mt-2">112 <span class="text-sm font-bold text-plum-500">次</span></div>
+            <p class="text-xs text-plum-500 mt-1.5">含 83 次網站點擊與影音參與次數</p>
+          </div>
+        </div>
+
+        <!-- Account Status Info Bar -->
+        <div class="pastel-card p-4 sm:px-6 shadow-pastel grid grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          <div>
+            <span class="text-plum-500 block">活動名稱</span>
+            <span class="font-black text-plum-900 text-sm mt-0.5 block">Campaign #1</span>
+          </div>
+          <div>
+            <span class="text-plum-500 block">活動類型</span>
+            <span class="font-extrabold text-lavender-500 text-sm mt-0.5 block">最高成效廣告 (Performance Max)</span>
+          </div>
+          <div>
+            <span class="text-plum-500 block">統計期間</span>
+            <span class="font-bold text-plum-900 text-sm mt-0.5 block">2026/12/07 – 2026/12/13</span>
+          </div>
+          <div>
+            <span class="text-plum-500 block">活動狀態備註</span>
+            <span class="inline-flex items-center gap-1.5 font-bold text-babypink-500 text-sm mt-0.5">
+              <span class="w-2 h-2 rounded-full bg-babypink-500"></span>
+              進行中草稿：1 則
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: 廣告時段與成長洞察 -->
+      <section id="sec-schedule" class="scroll-mt-24 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-lavender-500">Section 02 · Ad Schedule & 7-Day Insights</span>
+            <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-0.5">廣告時段與成長洞察</h2>
+            <p class="text-xs sm:text-sm text-plum-500 mt-1">投放時段皆設定為「上午 9:00 – 下午 9:00」，週四啟動放量並於週日迎來高峰</p>
+          </div>
+          <!-- Interactive Dual-Metric Toggle -->
+          <div class="inline-flex p-1 rounded-2xl bg-white border border-[#F3E1F5] self-start">
+            <button id="btnToggleClicks" onclick="setScheduleMode('clicks')" class="px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF] text-white shadow-sm transition cursor-pointer">
+              點擊次數與點閱率
+            </button>
+            <button id="btnToggleImpr" onclick="setScheduleMode('impr')" class="px-3.5 py-1.5 rounded-xl text-xs font-extrabold text-plum-500 hover:text-plum-900 transition cursor-pointer">
+              曝光次數與花費
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-3 gap-5">
+          <!-- Left 2 Cols: Interactive Pure Native SVG Chart -->
+          <div class="xl:col-span-2 pastel-card p-6 shadow-pastel flex flex-col justify-between">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h3 class="text-base font-black text-plum-900" id="scheduleChartHeading">週一至週日波段表現：點擊次數與點閱率 (%)</h3>
+              <div class="flex items-center gap-4 text-xs font-bold" id="scheduleChartLegend">
+                <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded bg-babypink-400 inline-block"></span>點擊次數</span>
+                <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded-full bg-lavender-500 inline-block"></span>點閱率 (%)</span>
+              </div>
+            </div>
+
+            <!-- Hover / Click Live Readout Box -->
+            <div id="scheduleHoverBox" class="mb-4 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-babypink-50 to-lavender-50 border border-[#F3E1F5] flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span class="font-extrabold text-plum-900">✨ 懸停或點擊長條查看各日明細（總計：83 點擊、1,794 曝光、4.63% CTR、$1.73 CPC、$143.25）</span>
+              <span class="font-bold text-lavender-500">時段小計：70 點擊 / 1,330 曝光 / $98.51</span>
+            </div>
+
+            <!-- Pure Native SVG Chart -->
+            <div class="w-full overflow-x-auto">
+              <svg id="scheduleSvgChart" viewBox="0 0 640 245" class="w-full h-auto select-none"></svg>
+            </div>
+
+            <!-- Daily Quick Table Strip -->
+            <div class="grid grid-cols-4 sm:grid-cols-7 gap-2 mt-4 pt-4 border-t border-[#F3E1F5] text-center text-[11px]">
+              <div class="p-2 rounded-xl bg-lavender-50/70">
+                <div class="font-bold text-plum-500">週一~三</div>
+                <div class="font-black text-plum-900 mt-0.5">0 點擊</div>
+              </div>
+              <div class="p-2 rounded-xl bg-babypink-50">
+                <div class="font-bold text-plum-700">週四</div>
+                <div class="font-black text-babypink-500 mt-0.5">8 點擊 · 9.09%</div>
+              </div>
+              <div class="p-2 rounded-xl bg-lavender-50">
+                <div class="font-bold text-plum-700">週五</div>
+                <div class="font-black text-lavender-500 mt-0.5">13 點擊 · 9.29%</div>
+              </div>
+              <div class="p-2 rounded-xl bg-babypink-50">
+                <div class="font-bold text-plum-700">週六</div>
+                <div class="font-black text-babypink-500 mt-0.5">15 點擊 · $1.10</div>
+              </div>
+              <div class="col-span-4 sm:col-span-3 p-2 rounded-xl bg-gradient-to-r from-babypink-100/80 to-lavender-100/80">
+                <div class="font-bold text-plum-700">週日流量最高峰</div>
+                <div class="font-black text-plum-900 mt-0.5">34 點擊 · 885 曝光 · 花費 $50.89</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 1 Col: Recent 7-Day Insights Card -->
+          <div class="pastel-card p-6 shadow-pastel flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-lavender-100 text-lavender-500 text-[11px] font-extrabold">近期 7 天洞察</span>
+                <span class="text-[11px] font-bold text-plum-500">2026/12/09 – 12/15</span>
+              </div>
+              <h3 class="text-base font-black text-plum-900 mt-2">對比前期（12/02 – 12/08）成長</h3>
+
+              <div class="mt-3.5 grid grid-cols-2 gap-2.5">
+                <div class="p-3 rounded-2xl bg-babypink-50 border border-[#F3E1F5]">
+                  <div class="text-[11px] font-bold text-plum-500">互動次數</div>
+                  <div class="text-lg font-black text-babypink-500 mt-0.5">+210.71%</div>
+                  <div class="text-[11px] font-bold text-plum-900">總計：87</div>
+                </div>
+                <div class="p-3 rounded-2xl bg-lavender-50 border border-[#F3E1F5]">
+                  <div class="text-[11px] font-bold text-plum-500">總費用</div>
+                  <div class="text-lg font-black text-lavender-500 mt-0.5">+497.71%</div>
+                  <div class="text-[11px] font-bold text-plum-900">總計：NT$ 125</div>
+                </div>
+                <div class="p-3 rounded-2xl bg-white border border-[#F3E1F5]">
+                  <div class="text-[11px] font-bold text-plum-500">平均費用</div>
+                  <div class="text-base font-black text-plum-900 mt-0.5">+92.37%</div>
+                  <div class="text-[11px] font-semibold text-plum-500">總計：NT$ 1.44</div>
+                </div>
+                <div class="p-3 rounded-2xl bg-white border border-[#F3E1F5]">
+                  <div class="text-[11px] font-bold text-plum-500">互動率</div>
+                  <div class="text-base font-black text-plum-700 mt-0.5">-33.97%</div>
+                  <div class="text-[11px] font-semibold text-plum-500">總計：5.72%</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Three Key Schedule Insights -->
+            <div class="space-y-2 pt-3 border-t border-[#F3E1F5] text-xs">
+              <div class="p-2.5 rounded-xl bg-babypink-50/80 text-plum-700">
+                <strong class="text-babypink-500">① 週五點閱率冠軍：</strong>創下全週最高 <strong>9.29% CTR</strong>，顯示週末前夕受眾對進修資訊點擊意願最積極。
+              </div>
+              <div class="p-2.5 rounded-xl bg-lavender-50/80 text-plum-700">
+                <strong class="text-lavender-500">② 週六成本效益最佳：</strong>單次點擊出價壓低至 <strong>NT$ 1.10</strong>，以最低成本收穫 15 次有效點擊。
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-[#F3E1F5] text-plum-700">
+                <strong class="text-plum-900">③ 週日流量大規模爆發：</strong>單日貢獻 <strong>34 次點擊</strong>與 <strong>885 次曝光</strong>，佔全週點擊逾四成。
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: 【新增】目標客層年齡分布（2026/12/07 – 12/13） -->
+      <section id="sec-demographics" class="scroll-mt-24 space-y-4">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-babypink-500">Section 03 · Audience Age Demographics</span>
+            <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-0.5">目標客層年齡分布（2026/12/07 – 12/13）</h2>
+            <p class="text-xs sm:text-sm text-plum-500 mt-1">依據 Google Ads 後台「目標對象／客層（年齡）」實測點擊分佈（合計 83 次點擊）</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-gradient-to-r from-babypink-100 to-lavender-100 text-plum-900 text-xs font-extrabold border border-[#F3E1F5]">
+            總計 83 次點擊 · 7 大年齡層區間
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <!-- Left 2 Cols: Pastel Pink x Lavender Native SVG Bar Chart -->
+          <div class="lg:col-span-2 pastel-card p-6 shadow-pastel flex flex-col justify-between">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <h3 class="text-base font-black text-plum-900">各年齡層點擊次數與佔比長條圖</h3>
+              <div class="flex items-center gap-3 text-xs font-bold">
+                <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded bg-gradient-to-b from-[#FF8FA3] to-[#9D7BFF] inline-block"></span>最高點擊峰值（65歲以上）</span>
+                <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded bg-gradient-to-b from-[#FFC2D4] to-[#D4BBFF] inline-block"></span>一般年齡區間</span>
+              </div>
+            </div>
+
+            <div class="w-full overflow-x-auto">
+              <svg id="ageSvgChart" viewBox="0 0 640 265" class="w-full h-auto select-none"></svg>
+            </div>
+
+            <!-- 7 Age Badges Row -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2 mt-4 pt-4 border-t border-[#F3E1F5] text-center text-[11px]">
+              <div class="p-2 rounded-xl bg-babypink-50">
+                <div class="text-plum-500 font-bold">18–24 歲</div>
+                <div class="font-black text-plum-900 mt-0.5">5 次 (6.0%)</div>
+              </div>
+              <div class="p-2 rounded-xl bg-lavender-50">
+                <div class="text-plum-500 font-bold">25–34 歲</div>
+                <div class="font-black text-plum-900 mt-0.5">8 次 (9.6%)</div>
+              </div>
+              <div class="p-2 rounded-xl bg-babypink-50">
+                <div class="text-plum-500 font-bold">35–44 歲</div>
+                <div class="font-black text-plum-900 mt-0.5">11 次 (13.3%)</div>
+              </div>
+              <div class="p-2 rounded-xl bg-lavender-50">
+                <div class="text-plum-500 font-bold">45–54 歲</div>
+                <div class="font-black text-plum-900 mt-0.5">6 次 (7.2%)</div>
+              </div>
+              <div class="p-2 rounded-xl bg-babypink-50">
+                <div class="text-plum-500 font-bold">55–64 歲</div>
+                <div class="font-black text-plum-900 mt-0.5">10 次 (12.0%)</div>
+              </div>
+              <div class="p-2 rounded-xl bg-gradient-to-br from-babypink-100 to-lavender-100 border border-[#F3E1F5]">
+                <div class="text-lavender-600 font-extrabold">65 歲以上</div>
+                <div class="font-black text-plum-900 mt-0.5">24 次 (28.9%)</div>
+              </div>
+              <div class="p-2 rounded-xl bg-lavender-50">
+                <div class="text-plum-500 font-bold">不明</div>
+                <div class="font-black text-plum-900 mt-0.5">19 次 (22.9%)</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 1 Col: Audience Age Insights Analysis Card -->
+          <div class="pastel-card p-6 shadow-pastel flex flex-col justify-between space-y-3.5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between">
+                <span class="px-2.5 py-0.5 rounded-full bg-babypink-100 text-babypink-500 text-[11px] font-extrabold">受眾結構深度解析</span>
+                <span class="text-xs font-bold text-plum-500">合計 83 次</span>
+              </div>
+              <h3 class="text-base font-black text-plum-900">客層輪廓與下階段優化建議</h3>
+
+              <div class="p-3.5 rounded-2xl bg-gradient-to-r from-babypink-50 to-lavender-50 border border-[#F3E1F5]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs font-black text-lavender-600">熟齡與家長族群佔比達 41.0%</span>
+                  <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-white text-plum-900">34 次點擊</span>
+                </div>
+                <p class="text-xs text-plum-700 leading-relaxed">
+                  <strong>65 歲以上（24 次，28.9%）</strong>與 <strong>55–64 歲（10 次，12.0%）</strong>合計佔比最高，反映<strong>父母長輩替子女搜尋碩士班升學資訊</strong>，以及 YouTube 家庭共用裝置推薦效應。
+                </p>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-babypink-50/70 border border-[#F3E1F5]">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="text-xs font-black text-babypink-500">25–44 歲在職青年核心決策層</span>
+                  <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-full bg-white text-plum-900">19 次 (22.9%)</span>
+                </div>
+                <p class="text-xs text-plum-700 leading-relaxed">
+                  包含 <strong>35–44 歲（11 次，13.3%）</strong>與 <strong>25–34 歲（8 次，9.6%）</strong>，加上 <strong>18–24 歲（5 次，6.0%）</strong>應屆畢業生，構成具備直接報考與職涯進修需求的主力受眾。
+                </p>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-white border border-[#F3E1F5]">
+                <div class="text-xs font-black text-plum-900 mb-1">💡 下一階段優化建議</div>
+                <p class="text-xs text-plum-500 leading-relaxed">
+                  建議針對 <strong>65 歲以上進行出價調整（適度降權）</strong>以減少無效誤觸，同時增設「<strong>家長關心子女碩士出路／外商就業</strong>」溝通文案，並將主要預算集中於 <strong>18–44 歲</strong>精準升學與在職族群。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: 頻道分布與跨裝置表現 -->
+      <section id="sec-channels" class="scroll-mt-24 space-y-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-lavender-500">Section 04 · Channels & Devices</span>
+          <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-0.5">頻道分布與跨裝置表現</h2>
+          <p class="text-xs sm:text-sm text-plum-500 mt-1">YouTube 影音版位貢獻近九成曝光與互動，手機裝置包辦 100% 網站點擊</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <!-- Channel Distribution Details -->
+          <div class="pastel-card p-6 shadow-pastel space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-black text-plum-900">管道分布明細（Campaign #1）</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-lavender-100 text-lavender-500 text-xs font-extrabold">總互動 112 次</span>
+            </div>
+
+            <div class="space-y-3">
+              <!-- YouTube -->
+              <div class="p-4 rounded-2xl bg-gradient-to-r from-babypink-50 to-white border border-[#F3E1F5]">
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="font-black text-sm text-plum-900">▶ YouTube</span>
+                  <span class="text-xs font-extrabold text-babypink-500">87.8% 曝光主力</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-babypink-100 overflow-hidden mb-2.5">
+                  <div class="h-full rounded-full bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF]" style="width: 87.8%"></div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-xs">
+                  <div><span class="text-plum-500">曝光：</span><strong class="text-plum-900">1,576</strong></div>
+                  <div><span class="text-plum-500">點擊：</span><strong class="text-plum-900">79</strong></div>
+                  <div><span class="text-plum-500">互動：</span><strong class="text-babypink-500">108 次</strong></div>
+                </div>
+              </div>
+
+              <!-- Discover -->
+              <div class="p-4 rounded-2xl bg-gradient-to-r from-lavender-50 to-white border border-[#F3E1F5]">
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="font-black text-sm text-plum-900">✦ Google 探索 (Discover)</span>
+                  <span class="text-xs font-extrabold text-lavender-500">12.2% 資訊流推薦</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-lavender-100 overflow-hidden mb-2.5">
+                  <div class="h-full rounded-full bg-lavender-400" style="width: 12.2%"></div>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-xs">
+                  <div><span class="text-plum-500">曝光：</span><strong class="text-plum-900">218</strong></div>
+                  <div><span class="text-plum-500">點擊：</span><strong class="text-plum-900">4</strong></div>
+                  <div><span class="text-plum-500">互動：</span><strong class="text-lavender-500">4 次</strong></div>
+                </div>
+              </div>
+
+              <!-- Zero Channels Summary -->
+              <div class="p-3.5 rounded-2xl bg-white border border-[#F3E1F5] text-xs text-plum-500 flex flex-wrap items-center justify-between gap-2">
+                <span>Gmail · 多媒體廣告聯播網 · Google 搜尋 · 地圖 · 搜尋夥伴</span>
+                <span class="font-bold text-plum-700">曝光 0 / 點擊 0 / 互動 0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cross-Device Performance Table & Visual Bar -->
+          <div class="pastel-card p-6 shadow-pastel space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-base font-black text-plum-900">跨裝置表現與視覺化比例</h3>
+              <span class="px-2.5 py-0.5 rounded-full bg-babypink-100 text-babypink-500 text-xs font-extrabold">手機點擊 100%</span>
+            </div>
+
+            <!-- Visual Proportion Bar -->
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-xs font-bold">
+                <span class="text-plum-900">點擊裝置佔比：手機 100%（83 / 83 次）</span>
+                <span class="text-lavender-500">曝光佔比：手機 92.6% · 平板 7.1%</span>
+              </div>
+              <div class="w-full h-3 rounded-full bg-lavender-100 overflow-hidden flex">
+                <div class="h-full bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF]" style="width: 92.6%" title="手機 92.6% 曝光"></div>
+                <div class="h-full bg-lavender-300" style="width: 7.1%" title="平板 7.1% 曝光"></div>
+                <div class="h-full bg-babypink-200" style="width: 0.3%" title="電腦 0.3% 曝光"></div>
+              </div>
+            </div>
+
+            <!-- Device Table -->
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr class="border-b border-[#F3E1F5] text-plum-500 font-extrabold">
+                    <th class="py-2.5 px-2">裝置</th>
+                    <th class="py-2.5 px-2 text-right">點擊</th>
+                    <th class="py-2.5 px-2 text-right">曝光</th>
+                    <th class="py-2.5 px-2 text-right">CTR</th>
+                    <th class="py-2.5 px-2 text-right">CPC</th>
+                    <th class="py-2.5 px-2 text-right">花費</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-[#F3E1F5]">
+                  <tr class="bg-babypink-50/60 font-bold text-plum-900">
+                    <td class="py-3 px-2">📱 手機</td>
+                    <td class="py-3 px-2 text-right text-babypink-500 font-black">83</td>
+                    <td class="py-3 px-2 text-right">1,662</td>
+                    <td class="py-3 px-2 text-right">4.99%</td>
+                    <td class="py-3 px-2 text-right">$1.71</td>
+                    <td class="py-3 px-2 text-right">$142.24</td>
+                  </tr>
+                  <tr class="text-plum-700">
+                    <td class="py-2.5 px-2 font-semibold">📟 平板電腦</td>
+                    <td class="py-2.5 px-2 text-right">0</td>
+                    <td class="py-2.5 px-2 text-right">128</td>
+                    <td class="py-2.5 px-2 text-right">0.00%</td>
+                    <td class="py-2.5 px-2 text-right">—</td>
+                    <td class="py-2.5 px-2 text-right">$0.76</td>
+                  </tr>
+                  <tr class="text-plum-700">
+                    <td class="py-2.5 px-2 font-semibold">💻 電腦</td>
+                    <td class="py-2.5 px-2 text-right">0</td>
+                    <td class="py-2.5 px-2 text-right">4</td>
+                    <td class="py-2.5 px-2 text-right">0.00%</td>
+                    <td class="py-2.5 px-2 text-right">—</td>
+                    <td class="py-2.5 px-2 text-right">$0.26</td>
+                  </tr>
+                  <tr class="text-plum-500">
+                    <td class="py-2.5 px-2 font-semibold">📺 電視螢幕</td>
+                    <td class="py-2.5 px-2 text-right">0</td>
+                    <td class="py-2.5 px-2 text-right">0</td>
+                    <td class="py-2.5 px-2 text-right">—</td>
+                    <td class="py-2.5 px-2 text-right">—</td>
+                    <td class="py-2.5 px-2 text-right">$0.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: 17 組搜尋主題策略矩陣 -->
+      <section id="sec-themes" class="scroll-mt-24 space-y-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-3">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-babypink-500">Section 05 · 17 Search Themes Matrix</span>
+            <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-0.5">17 組搜尋主題策略矩陣</h2>
+            <p class="text-xs sm:text-sm text-plum-500 mt-1">完整收錄後台設定之 17 組搜尋主題詞彙，點擊分類按鈕可即時篩選對應意圖主題</p>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5" id="themeFilterGroup">
+            <button onclick="renderSearchThemes('all', this)" class="theme-btn nav-pill-active px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 transition cursor-pointer">全部 (17)</button>
+            <button onclick="renderSearchThemes('ai', this)" class="theme-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">AI 與數位科技趨勢 (4)</button>
+            <button onclick="renderSearchThemes('eval', this)" class="theme-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">系所評價與比較 (4)</button>
+            <button onclick="renderSearchThemes('career', this)" class="theme-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">職涯發展與外商就業 (4)</button>
+            <button onclick="renderSearchThemes('resource', this)" class="theme-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">多元學習與創新資源 (5)</button>
+          </div>
+        </div>
+
+        <div class="pastel-card p-6 shadow-pastel">
+          <div id="searchThemesContainer" class="flex flex-wrap gap-2.5"></div>
+        </div>
+      </section>
+
+      <!-- Section 6: 素材資源成效明細與全版位模擬預覽 -->
+      <section id="sec-assets" class="scroll-mt-24 space-y-4">
+        <div>
+          <span class="text-xs font-extrabold uppercase tracking-wider text-lavender-500">Section 06 · Creative Assets & Ad Preview</span>
+          <h2 class="text-xl sm:text-2xl font-black text-plum-900 mt-0.5">素材資源成效明細與全版位模擬預覽</h2>
+          <p class="text-xs sm:text-sm text-plum-500 mt-1">切換檢視標題、長標題、說明與圖片素材實測數據，並於右側互動預覽實際版位</p>
+        </div>
+
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
+          <!-- Left 7 Cols: Assets Performance Table -->
+          <div class="xl:col-span-7 pastel-card p-6 shadow-pastel space-y-4">
+            <div class="flex flex-wrap gap-2" id="assetTabGroup">
+              <button onclick="renderAssetTable('headlines', this)" class="asset-btn nav-pill-active px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 transition cursor-pointer">標題 (3)</button>
+              <button onclick="renderAssetTable('longHeadlines', this)" class="asset-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">長標題 (3)</button>
+              <button onclick="renderAssetTable('descriptions', this)" class="asset-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">說明 (3)</button>
+              <button onclick="renderAssetTable('media', this)" class="asset-btn px-3.5 py-1.5 rounded-full text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">商家與圖片素材 (3)</button>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse min-w-[520px] text-xs">
+                <thead>
+                  <tr class="border-b border-[#F3E1F5] text-plum-500 font-extrabold">
+                    <th class="py-2.5 px-2">素材資源</th>
+                    <th class="py-2.5 px-2 text-right">點擊</th>
+                    <th class="py-2.5 px-2 text-right">曝光</th>
+                    <th class="py-2.5 px-2 text-right">點閱率</th>
+                    <th class="py-2.5 px-2 text-right">平均CPC</th>
+                    <th class="py-2.5 px-2 text-right">花費</th>
+                  </tr>
+                </thead>
+                <tbody id="assetTableBody" class="divide-y divide-[#F3E1F5]"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Right 5 Cols: Interactive Ad Preview Simulator -->
+          <div class="xl:col-span-5 pastel-card p-6 shadow-pastel flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="text-base font-black text-plum-900">互動式廣告模擬預覽</h3>
+                <button onclick="nextPreviewCombo()" class="px-3 py-1.5 rounded-xl bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF] text-white text-[11px] font-extrabold shadow-sm hover:opacity-95 transition cursor-pointer">
+                  ✨ 輪播文案組合
+                </button>
+              </div>
+
+              <!-- Placement Tabs -->
+              <div class="flex gap-2" id="placementBtnGroup">
+                <button onclick="setPreviewPlacement('youtube', this)" class="place-btn nav-pill-active flex-1 py-1.5 px-3 rounded-xl text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 transition cursor-pointer">
+                  ▶ YouTube 首頁動態
+                </button>
+                <button onclick="setPreviewPlacement('discover', this)" class="place-btn flex-1 py-1.5 px-3 rounded-xl text-xs font-extrabold bg-white border border-[#F3E1F5] text-plum-700 hover:bg-lavender-50 transition cursor-pointer">
+                  ✦ Google 探索 Discover
+                </button>
+              </div>
+
+              <!-- Simulated Mobile Ad Card -->
+              <div class="rounded-2xl bg-white border border-[#F3E1F5] shadow-pastel overflow-hidden">
+                <div class="px-3.5 py-2 bg-gradient-to-r from-babypink-50 to-lavender-50 border-b border-[#F3E1F5] flex items-center justify-between text-[11px]">
+                  <span id="simPlacementTag" class="font-extrabold text-plum-700">YouTube 首頁動態版位（1,576 曝光）</span>
+                  <span class="px-2 py-0.5 rounded bg-white text-lavender-500 font-bold border border-[#F3E1F5]">贊助商廣告</span>
+                </div>
+
+                <!-- Pure SVG Visual Asset Banner -->
+                <div class="h-36 bg-gradient-to-br from-[#FFC2D4] via-[#E5D4FF] to-[#B892FF] flex items-center justify-center p-4">
+                  <svg viewBox="0 0 360 110" class="w-full h-full">
+                    <rect x="12" y="10" width="336" height="90" rx="16" fill="white" fill-opacity="0.35" stroke="white" stroke-opacity="0.6"/>
+                    <text x="180" y="48" text-anchor="middle" fill="#3D2C4D" font-size="15" font-weight="900">逢甲大學全球行銷碩士班</text>
+                    <text x="180" y="72" text-anchor="middle" fill="#5A456E" font-size="11" font-weight="700">AI 數位行銷 × 品牌策略 × 國際視野</text>
+                  </svg>
+                </div>
+
+                <div class="p-4 space-y-2">
+                  <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-gradient-to-br from-[#FF8FA3] to-[#9D7BFF] text-white text-[9px] font-black flex items-center justify-center">FCU</span>
+                    <span class="text-xs font-extrabold text-plum-900">逢甲大學全球行銷碩士班</span>
+                  </div>
+                  <h4 id="simHeadline" class="text-sm font-black text-plum-900 leading-snug">
+                    想學習品牌經營、AI數位行銷與市場分析嗎？認識逢甲行銷系，開啟你的行銷專業之路
+                  </h4>
+                  <p id="simDesc" class="text-xs text-plum-500 leading-relaxed">
+                    對AI、社群媒體及行銷企劃有興趣嗎？探索數位行銷新趨勢，發掘更多學習與發展可能。
+                  </p>
+                  <div class="pt-1.5 flex items-center justify-between">
+                    <span id="simMetricBadge" class="text-[11px] font-extrabold text-babypink-500">🏆 最高點閱率組合（CTR 9.42%）</span>
+                    <span class="px-3 py-1 rounded-full bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF] text-white text-[11px] font-bold">瞭解詳情</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="pastel-card p-6 text-center shadow-pastel space-y-1.5">
+        <p class="text-sm font-black text-plum-900">M1530022 張晏甄 ｜ 逢甲大學全球行銷碩士班 — Google Ads 投放結案報告</p>
+        <p class="text-xs text-plum-500">完整彙整 2026/12/07 – 12/13 最高成效廣告（Campaign #1）實測數據與客層年齡洞察</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastBanner" class="fixed bottom-6 right-6 z-50 translate-y-20 opacity-0 pointer-events-none transition-all duration-300 px-5 py-3 rounded-2xl bg-plum-900 text-white text-xs font-bold shadow-pastel-lg flex items-center gap-2">
+    <span class="w-2.5 h-2.5 rounded-full bg-babypink-300"></span>
+    <span id="toastText">已複製完整結案摘要！</span>
+  </div>
+
+  <script>
+    // 1. Ad Schedule Data (Mon - Sun)
+    const scheduleRecords = [
+      { day: '週一', clicks: 0, impr: 0, ctr: 0, cpc: 0, cost: 0 },
+      { day: '週二', clicks: 0, impr: 0, ctr: 0, cpc: 0, cost: 0 },
+      { day: '週三', clicks: 0, impr: 0, ctr: 0, cpc: 0, cost: 0 },
+      { day: '週四', clicks: 8, impr: 88, ctr: 9.09, cpc: 1.83, cost: 14.65 },
+      { day: '週五', clicks: 13, impr: 140, ctr: 9.29, cpc: 1.27, cost: 16.48 },
+      { day: '週六', clicks: 15, impr: 217, ctr: 6.91, cpc: 1.10, cost: 16.49 },
+      { day: '週日', clicks: 34, impr: 885, ctr: 3.84, cpc: 1.50, cost: 50.89 }
+    ];
+
+    function renderScheduleSvg(mode) {
+      const svg = document.getElementById('scheduleSvgChart');
+      const W = 640, H = 245;
+      const padL = 44, padR = 44, padT = 26, padB = 38;
+      const chartW = W - padL - padR;
+      const chartH = H - padT - padB;
+      const step = chartW / scheduleRecords.length;
+
+      const maxBar = mode === 'clicks' ? 40 : 1000;
+      const maxLine = mode === 'clicks' ? 10 : 60;
+
+      let html = `
+        <defs>
+          <linearGradient id="pastelBarGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FF8FA3"/>
+            <stop offset="100%" stop-color="#D4BBFF"/>
+          </linearGradient>
+        </defs>
+      `;
+
+      for (let i = 0; i <= 4; i++) {
+        const y = padT + (chartH / 4) * i;
+        const leftLabel = Math.round(maxBar - (maxBar / 4) * i);
+        const rightLabel = mode === 'clicks'
+          ? (maxLine - (maxLine / 4) * i).toFixed(0) + '%'
+          : '$' + (maxLine - (maxLine / 4) * i).toFixed(0);
+        html += `
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#F3E1F5" stroke-width="1" stroke-dasharray="3 3"/>
+          <text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#7B688C" font-size="10" font-weight="600">${leftLabel}</text>
+          <text x="${W - padR + 8}" y="${y + 4}" text-anchor="start" fill="#9D7BFF" font-size="10" font-weight="700">${rightLabel}</text>
+        `;
+      }
+
+      const pts = [];
+      scheduleRecords.forEach((d, idx) => {
+        const cx = padL + step * idx + step / 2;
+        const bVal = mode === 'clicks' ? d.clicks : d.impr;
+        const lVal = mode === 'clicks' ? d.ctr : d.cost;
+        const bH = (bVal / maxBar) * chartH;
+        const bY = padT + chartH - bH;
+        const bW = 34;
+        const lY = padT + chartH - (lVal / maxLine) * chartH;
+        pts.push({ x: cx, y: lY, idx });
+
+        html += `
+          <g class="cursor-pointer" onmouseenter="showScheduleDetail(${idx})" onclick="showScheduleDetail(${idx})">
+            <rect x="${cx - bW / 2}" y="${bY}" width="${bW}" height="${Math.max(bH, 2)}" rx="8" fill="url(#pastelBarGrad)" class="svg-bar-anim"/>
+            <text x="${cx}" y="${bY - 6}" text-anchor="middle" fill="#3D2C4D" font-size="10" font-weight="800">${bVal > 0 ? bVal : ''}</text>
+            <text x="${cx}" y="${H - 12}" text-anchor="middle" fill="#5A456E" font-size="11" font-weight="700">${d.day}</text>
+          </g>
+        `;
+      });
+
+      const polyPts = pts.map(p => `${p.x},${p.y}`).join(' ');
+      html += `<polyline fill="none" stroke="#9D7BFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${polyPts}"/>`;
+      pts.forEach(p => {
+        html += `<circle cx="${p.x}" cy="${p.y}" r="4.5" fill="#FFFFFF" stroke="#9D7BFF" stroke-width="2.5" class="cursor-pointer" onmouseenter="showScheduleDetail(${p.idx})" onclick="showScheduleDetail(${p.idx})"/>`;
+      });
+
+      svg.innerHTML = html;
+    }
+
+    function showScheduleDetail(idx) {
+      const d = scheduleRecords[idx];
+      document.getElementById('scheduleHoverBox').innerHTML = `
+        <span class="font-extrabold text-plum-900">📅 ${d.day}（上午 9:00 – 下午 9:00）：點擊 ${d.clicks} 次 · 曝光 ${d.impr} 次 · 點閱率 ${d.ctr.toFixed(2)}% · CPC $${d.cpc.toFixed(2)} · 花費 $${d.cost.toFixed(2)}</span>
+        <span class="font-bold text-babypink-500">總計：83 點擊 / 1,794 曝光 / $143.25</span>
+      `;
+    }
+
+    function setScheduleMode(mode) {
+      const b1 = document.getElementById('btnToggleClicks');
+      const b2 = document.getElementById('btnToggleImpr');
+      const heading = document.getElementById('scheduleChartHeading');
+      const legend = document.getElementById('scheduleChartLegend');
+
+      if (mode === 'clicks') {
+        b1.className = 'px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF] text-white shadow-sm transition cursor-pointer';
+        b2.className = 'px-3.5 py-1.5 rounded-xl text-xs font-extrabold text-plum-500 hover:text-plum-900 transition cursor-pointer';
+        heading.textContent = '週一至週日波段表現：點擊次數與點閱率 (%)';
+        legend.innerHTML = `
+          <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded bg-babypink-400 inline-block"></span>點擊次數</span>
+          <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded-full bg-lavender-500 inline-block"></span>點閱率 (%)</span>
+        `;
+      } else {
+        b2.className = 'px-3.5 py-1.5 rounded-xl text-xs font-extrabold bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF] text-white shadow-sm transition cursor-pointer';
+        b1.className = 'px-3.5 py-1.5 rounded-xl text-xs font-extrabold text-plum-500 hover:text-plum-900 transition cursor-pointer';
+        heading.textContent = '週一至週日波段表現：曝光次數與花費 (NT$)';
+        legend.innerHTML = `
+          <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded bg-babypink-400 inline-block"></span>曝光次數</span>
+          <span class="flex items-center gap-1.5 text-plum-700"><span class="w-3 h-3 rounded-full bg-lavender-500 inline-block"></span>花費 (NT$)</span>
+        `;
+      }
+      renderScheduleSvg(mode);
+    }
+
+    // 2. Age Demographics Data (7 Age Groups, Total 83 Clicks)
+    const ageRecords = [
+      { label: '18–24 歲', clicks: 5, pct: '6.0%', peak: false },
+      { label: '25–34 歲', clicks: 8, pct: '9.6%', peak: false },
+      { label: '35–44 歲', clicks: 11, pct: '13.3%', peak: false },
+      { label: '45–54 歲', clicks: 6, pct: '7.2%', peak: false },
+      { label: '55–64 歲', clicks: 10, pct: '12.0%', peak: false },
+      { label: '65 歲以上', clicks: 24, pct: '28.9%', peak: true },
+      { label: '不明', clicks: 19, pct: '22.9%', peak: false }
+    ];
+
+    function renderAgeSvg() {
+      const svg = document.getElementById('ageSvgChart');
+      const W = 640, H = 265;
+      const padL = 40, padR = 20, padT = 32, padB = 42;
+      const chartW = W - padL - padR;
+      const chartH = H - padT - padB;
+      const step = chartW / ageRecords.length;
+      const maxVal = 30;
+
+      let html = `
+        <defs>
+          <linearGradient id="ageNormalGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FFC2D4"/>
+            <stop offset="100%" stop-color="#D4BBFF"/>
+          </linearGradient>
+          <linearGradient id="agePeakGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FF8FA3"/>
+            <stop offset="100%" stop-color="#9D7BFF"/>
+          </linearGradient>
+        </defs>
+      `;
+
+      for (let i = 0; i <= 3; i++) {
+        const y = padT + (chartH / 3) * i;
+        const val = Math.round(maxVal - (maxVal / 3) * i);
+        html += `
+          <line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#F3E1F5" stroke-width="1" stroke-dasharray="3 3"/>
+          <text x="${padL - 8}" y="${y + 4}" text-anchor="end" fill="#7B688C" font-size="10" font-weight="600">${val}</text>
+        `;
+      }
+
+      ageRecords.forEach((d, idx) => {
+        const cx = padL + step * idx + step / 2;
+        const barH = (d.clicks / maxVal) * chartH;
+        const barY = padT + chartH - barH;
+        const barW = 42;
+        const fillGrad = d.peak ? 'url(#agePeakGrad)' : 'url(#ageNormalGrad)';
+
+        html += `
+          <g>
+            <rect x="${cx - barW / 2}" y="${barY}" width="${barW}" height="${barH}" rx="10" fill="${fillGrad}" class="svg-bar-anim"/>
+            <text x="${cx}" y="${barY - 15}" text-anchor="middle" fill="#3D2C4D" font-size="11" font-weight="900">${d.clicks} 次</text>
+            <text x="${cx}" y="${barY - 3}" text-anchor="middle" fill="${d.peak ? '#A855F7' : '#F472B6'}" font-size="9.5" font-weight="800">(${d.pct})</text>
+            <text x="${cx}" y="${H - 14}" text-anchor="middle" fill="#5A456E" font-size="11" font-weight="700">${d.label}</text>
+          </g>
+        `;
+      });
+
+      svg.innerHTML = html;
+    }
+
+    // 3. 17 Search Themes Matrix
+    const searchThemeItems = [
+      { name: '逢甲AI行銷課程', cat: 'ai', label: 'AI 與數位科技趨勢' },
+      { name: '逢甲智慧科技', cat: 'ai', label: 'AI 與數位科技趨勢' },
+      { name: '逢甲AI短影音', cat: 'ai', label: 'AI 與數位科技趨勢' },
+      { name: '逢甲KOL行銷', cat: 'ai', label: 'AI 與數位科技趨勢' },
+      { name: '逢甲行銷系評價', cat: 'eval', label: '系所評價與比較' },
+      { name: '逢甲行銷系特色', cat: 'eval', label: '系所評價與比較' },
+      { name: '逢甲行銷系跟企管系差在哪', cat: 'eval', label: '系所評價與比較' },
+      { name: '逢甲行銷系值得讀嗎', cat: 'eval', label: '系所評價與比較' },
+      { name: '逢甲外商工作', cat: 'career', label: '職涯發展與外商就業' },
+      { name: '逢甲行銷系就業方向', cat: 'career', label: '職涯發展與外商就業' },
+      { name: '逢甲行銷系就業機會多嗎', cat: 'career', label: '職涯發展與外商就業' },
+      { name: '逢甲行銷系實習', cat: 'career', label: '職涯發展與外商就業' },
+      { name: '逢甲行銷學習資源', cat: 'resource', label: '多元學習與創新資源' },
+      { name: '逢甲數位學習', cat: 'resource', label: '多元學習與創新資源' },
+      { name: '逢甲跨領域學習', cat: 'resource', label: '多元學習與創新資源' },
+      { name: '逢甲創新教育', cat: 'resource', label: '多元學習與創新資源' },
+      { name: '逢甲大學創意活動', cat: 'resource', label: '多元學習與創新資源' }
+    ];
+
+    function renderSearchThemes(filterCat, btnEl) {
+      if (btnEl) {
+        document.querySelectorAll('.theme-btn').forEach(b => b.classList.remove('nav-pill-active'));
+        btnEl.classList.add('nav-pill-active');
+      }
+      const list = filterCat === 'all' ? searchThemeItems : searchThemeItems.filter(i => i.cat === filterCat);
+      document.getElementById('searchThemesContainer').innerHTML = list.map((item, i) => `
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-gradient-to-r ${i % 2 === 0 ? 'from-babypink-50 to-white' : 'from-lavender-50 to-white'} border border-[#F3E1F5] shadow-sm">
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold ${i % 2 === 0 ? 'bg-babypink-100 text-babypink-500' : 'bg-lavender-100 text-lavender-500'}">${item.label}</span>
+          <span class="text-xs sm:text-sm font-bold text-plum-900">${item.name}</span>
+        </div>
+      `).join('');
+    }
+
+    // 4. Assets Performance Data
+    const assetTabsData = {
+      headlines: [
+        { text: '逢甲行銷系AI數位行銷專業學習', clicks: 55, impr: 1166, ctr: '4.72%', cpc: '$1.57', cost: '$86.35', star: true },
+        { text: '逢甲行銷系課程特色與升學選擇', clicks: 18, impr: 418, ctr: '4.31%', cpc: '$2.29', cost: '$41.28', star: false },
+        { text: '逢甲行銷系未來發展與就業出路', clicks: 10, impr: 210, ctr: '4.76%', cpc: '$1.56', cost: '$15.62', star: false }
+      ],
+      longHeadlines: [
+        { text: '想學習品牌經營、AI數位行銷與市場分析嗎？認識逢甲行銷系，開啟你的行銷專業之路', clicks: 18, impr: 191, ctr: '9.42%', cpc: '$1.38', cost: '$24.83', star: true },
+        { text: '逢甲行銷系培養跨領域專業能力，結合數位科技與創意思維，探索未來職涯新方向', clicks: 13, impr: 182, ctr: '7.14%', cpc: '$1.69', cost: '$22.02', star: false },
+        { text: '從行銷企劃到國際市場，探索逢甲行銷系的多元學習方向，培養未來職場競爭力', clicks: 10, impr: 173, ctr: '5.78%', cpc: '$2.33', cost: '$23.28', star: false }
+      ],
+      descriptions: [
+        { text: '對AI、社群媒體及行銷企劃有興趣嗎？探索數位行銷新趨勢，發掘更多學習與發展可能。', clicks: 47, impr: 752, ctr: '6.25%', cpc: '$1.65', cost: '$77.76', star: true },
+        { text: '想了解國際行銷與品牌策略？透過行銷專業探索不同產業，拓展視野，規劃未來職涯。', clicks: 27, impr: 853, ctr: '3.17%', cpc: '$1.64', cost: '$44.37', star: false },
+        { text: '從行銷專業出發，認識品牌經營、數位科技與市場分析，培養多元能力，掌握未來發展機會。', clicks: 7, impr: 107, ctr: '6.54%', cpc: '$1.71', cost: '$11.99', star: false }
+      ],
+      media: [
+        { text: '商家名稱：逢甲大學全球行銷碩士班', clicks: 83, impr: 1794, ctr: '4.63%', cpc: '$1.73', cost: '$143.25', star: true },
+        { text: '圖片素材 1085 × 1080（方形商業討論圖）', clicks: 29, impr: 724, ctr: '4.01%', cpc: '$1.51', cost: '$43.84', star: false },
+        { text: '圖片素材 2048 × 1070（橫幅團隊企劃圖）', clicks: 11, impr: 444, ctr: '2.48%', cpc: '$1.84', cost: '$20.21', star: false }
+      ]
+    };
+
+    function renderAssetTable(tabKey, btnEl) {
+      if (btnEl) {
+        document.querySelectorAll('.asset-btn').forEach(b => b.classList.remove('nav-pill-active'));
+        btnEl.classList.add('nav-pill-active');
+      }
+      document.getElementById('assetTableBody').innerHTML = assetTabsData[tabKey].map(row => `
+        <tr class="hover:bg-lavender-50/50 transition">
+          <td class="py-3 px-2 font-bold text-plum-900">
+            <div class="flex items-start gap-1.5">
+              ${row.star ? '<span class="shrink-0 mt-0.5 px-2 py-0.5 rounded-full bg-gradient-to-r from-[#FF8FA3] to-[#9D7BFF] text-white text-[10px] font-extrabold">主力</span>' : ''}
+              <span>${row.text}</span>
+            </div>
+          </td>
+          <td class="py-3 px-2 text-right font-black text-plum-900">${row.clicks}</td>
+          <td class="py-3 px-2 text-right text-plum-700">${row.impr.toLocaleString()}</td>
+          <td class="py-3 px-2 text-right font-extrabold ${row.star ? 'text-babypink-500' : 'text-lavender-500'}">${row.ctr}</td>
+          <td class="py-3 px-2 text-right text-plum-700">${row.cpc}</td>
+          <td class="py-3 px-2 text-right font-bold text-plum-900">${row.cost}</td>
+        </tr>
+      `).join('');
+    }
+
+    // 5. Interactive Ad Preview Simulator
+    const previewCombinations = [
+      {
+        headline: '想學習品牌經營、AI數位行銷與市場分析嗎？認識逢甲行銷系，開啟你的行銷專業之路',
+        desc: '對AI、社群媒體及行銷企劃有興趣嗎？探索數位行銷新趨勢，發掘更多學習與發展可能。',
+        badge: '🏆 最高點閱率組合（CTR 9.42%）'
+      },
+      {
+        headline: '逢甲行銷系AI數位行銷專業學習',
+        desc: '想了解國際行銷與品牌策略？透過行銷專業探索不同產業，拓展視野，規劃未來職涯。',
+        badge: '🔥 最高點擊量標題（55 點擊 · 1,166 曝光）'
+      },
+      {
+        headline: '逢甲行銷系培養跨領域專業能力，結合數位科技與創意思維，探索未來職涯新方向',
+        desc: '從行銷專業出發，認識品牌經營、數位科技與市場分析，培養多元能力，掌握未來發展機會。',
+        badge: '✨ 跨域多元能力訴求（CTR 7.14%）'
+      }
+    ];
+    let comboIndex = 0;
+
+    function nextPreviewCombo() {
+      comboIndex = (comboIndex + 1) % previewCombinations.length;
+      const item = previewCombinations[comboIndex];
+      document.getElementById('simHeadline').textContent = item.headline;
+      document.getElementById('simDesc').textContent = item.desc;
+      document.getElementById('simMetricBadge').textContent = item.badge;
+    }
+
+    function setPreviewPlacement(placement, btnEl) {
+      if (btnEl) {
+        document.querySelectorAll('.place-btn').forEach(b => b.classList.remove('nav-pill-active'));
+        btnEl.classList.add('nav-pill-active');
+      }
+      document.getElementById('simPlacementTag').textContent =
+        placement === 'youtube'
+          ? 'YouTube 首頁動態版位（1,576 曝光）'
+          : 'Google 探索 Discover 版位（218 曝光）';
+    }
+
+    // 6. Copy Summary & Scroll Spy
+    function copyReportSummary() {
+      const text = [
+        '【逢甲大學全球行銷碩士班 — Google Ads 最高成效投放結案報告】',
+        '報告製作者：M1530022 張晏甄',
+        '統計區間：2026/12/07 – 12/13（Campaign #1）',
+        '• 核心成效：曝光 1,794 次｜點擊 83 次｜平均 CTR 4.63%｜平均 CPC NT$ 1.73｜總花費 NT$ 143.25｜總互動 112 次',
+        '• 廣告時段：週五最高 CTR 9.29%、週六最低 CPC $1.10、週日單日最高 34 點擊（885 曝光）',
+        '• 近期 7 天洞察（12/09–12/15）：互動 +210.71%（總計 87）、總費用 +497.71%（總計 NT$ 125）、互動率 5.72%',
+        '• 目標客層年齡：65 歲以上 24 次（28.9%）、不明 19 次（22.9%）、35–44 歲 11 次（13.3%）、55–64 歲 10 次（12.0%）、25–34 歲 8 次（9.6%）、45–54 歲 6 次（7.2%）、18–24 歲 5 次（6.0%）',
+        '• 頻道與跨裝置：YouTube 1,576 曝光（79 點擊 / 108 互動）、探索 218 曝光（4 點擊）；手機點擊佔比 100%（83 次）',
+        '• 冠軍文案：長標題「想學習品牌經營、AI數位行銷與市場分析嗎？認識逢甲行銷系，開啟你的行銷專業之路」創下 9.42% 最高點閱率'
+      ].join('\n');
+
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+
+      const toast = document.getElementById('toastBanner');
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      setTimeout(() => toast.classList.add('translate-y-20', 'opacity-0'), 2600);
+    }
+
+    window.addEventListener('scroll', () => {
+      const ids = ['sec-overview', 'sec-schedule', 'sec-demographics', 'sec-channels', 'sec-themes', 'sec-assets'];
+      let activeId = 'sec-overview';
+      ids.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && window.scrollY >= el.offsetTop - 160) activeId = id;
+      });
+      document.querySelectorAll('#desktopNav .nav-link, #mobileNav .nav-link').forEach(a => {
+        a.classList.remove('nav-pill-active');
+        if (a.getAttribute('href') === '#' + activeId) a.classList.add('nav-pill-active');
+      });
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderScheduleSvg('clicks');
+      renderAgeSvg();
+      renderSearchThemes('all');
+      renderAssetTable('headlines');
+    });
+  </script>
+</body>
+</html>
